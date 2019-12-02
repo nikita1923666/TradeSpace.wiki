@@ -1,3 +1,4 @@
+## Trade
 ### Members
 * buyer_id: String (uid)
 * seller_id: String (uid)
@@ -14,7 +15,8 @@
 * render_for_buyer(renderedTrade): Bool
 * render_for_seller(renderedTrade): Bool
 
-# MoneyTrade extends Trade
+## MoneyTrade 
+extends Trade
 ### Members
 * buying_amount: number
 * buying_item: String
