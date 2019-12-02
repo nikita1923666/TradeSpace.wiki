@@ -15,3 +15,34 @@ RETURNS:
 * 400: Bad request
 * 500: Internal server errro
 
+# The Models
+## Base Rendered Trade
+This is a "view" of the trade model stored in firebase that gets returned whenever the frontend client interacts with the Trade API.
+
+```python
+'trade_id': str, #id of trade object
+'requesting_user_is': "BUYER" | "SELLER",
+'status': 0 | 1 | 2 | 3 | 4, #see image below for status meanings
+'other_user':
+{
+    'user_id': str # uid of other user,
+    'display_name': str
+    'email': str, 
+    'phone_number': str,
+    'photo_url': str
+},
+```
+
+![image](https://user-images.githubusercontent.com/18088721/69928329-25b91280-1470-11ea-8a85-780c92c14d3f.png)
+```
+'your_item':
+{
+    'item_id': str,
+    'title': str,
+    'photo_url': str,
+    'location': str,
+    'tags': [str],
+    'description': str,
+    'owner_uid': str
+},
+```
