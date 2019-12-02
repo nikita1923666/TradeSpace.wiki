@@ -1,0 +1,15 @@
+### Members
+* buyer_id: String (uid)
+* seller_id: String (uid)
+* selling_item: String (item_id)
+* type: "BarterTrade" | "MoneyAndBarterTrade" | "MoneyTrade"
+* status: "Pending" | "Completed" | "Cancelled"
+
+### Methods
+* execute: Bool
+* compute_status(uid): int
+* mark_completed(): null
+* mark_cancelled(): null
+* render(uid): RenderedTrade
+* render_for_buyer(renderedTrade): Bool
+* render_for_seller(renderedTrade): Bool
