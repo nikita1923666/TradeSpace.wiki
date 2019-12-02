@@ -25,7 +25,7 @@ extends Trade
 * render_for_seller(renderedTrade): Bool
 * render_for_buyer(renderedTrade): Bool
 
-## MoneyTrade 
+## BarterAndMoneyTrade 
 extends Trade
 ### Members
 * buying_amount: number
@@ -37,7 +37,7 @@ extends Trade
 * render_for_seller(renderedTrade): Bool
 * render_for_buyer(renderedTrade): Bool
 
-## BarterAndMoneyTrade
+## MoneyTrade
 extends Trade
 ### Members
 *buying_amount: number
