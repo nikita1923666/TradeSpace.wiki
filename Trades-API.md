@@ -32,11 +32,7 @@ This is a "view" of the trade model stored in firebase that gets returned whenev
     'phone_number': str,
     'photo_url': str
 },
-```
-
-![image](https://user-images.githubusercontent.com/18088721/69928329-25b91280-1470-11ea-8a85-780c92c14d3f.png)
-```
-'your_item':
+'your_item'/'their_item': # key  changes depending on if the buyer or the seller makes the call.
 {
     'item_id': str,
     'title': str,
@@ -46,4 +42,9 @@ This is a "view" of the trade model stored in firebase that gets returned whenev
     'description': str,
     'owner_uid': str
 },
+```
+
+![image](https://user-images.githubusercontent.com/18088721/69928329-25b91280-1470-11ea-8a85-780c92c14d3f.png)
+```
+
 ```
