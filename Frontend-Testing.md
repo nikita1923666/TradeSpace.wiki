@@ -14,6 +14,8 @@ For help installing use: https://docs.cypress.io/guides/getting-started/installi
 
 https://www.youtube.com/watch?v=XD609s7hQM4&feature=youtu.be&fbclid=IwAR2cUvBhPcyewB8On59dZKyjE1bfR8VYfFgX5fQ36xea0K3TwC1XmPqQBvQ
 
+Features the frontend Cypress test tests for:
+
 Search: Look for an item in the search bar and make sure that it's a relevant item.
 
 Check if item components exist: Look for an item and make sure the item UI looks exactly as expected.
